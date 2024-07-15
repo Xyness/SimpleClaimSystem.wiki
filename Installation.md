@@ -1,5 +1,3 @@
-# How to install SimpleClaimSystem
-
 1. **Prerequisites**
 
 * Java version > 18
